@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* High-End Emerald Palette */
+  --primary-deep: #064e3b;      /* Deep Forest Green */
+  --primary: #10b981;           /* Emerald Green */
+  --primary-light: #d1fae5;     /* Soft Mint */
+  --accent: #fbbf24;            /* Amber Gold for contrast */
+  --bg-pure: #ffffff;
+  --bg-surface: #f8fafc;        /* Subtle off-white */
+  --text-rich: #020617;         /* Deepest Blue/Black */
+  --text-muted: #64748b;        /* Professional Gray */
+  
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-accent: 'Playfair Display', serif;
+}
+
+body {
+  background-color: var(--bg-pure);
+  color: var(--text-rich);
+  font-family: var(--font-body);
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.italic-accent {
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* Glassmorphism */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(16, 185, 129, 0.1);
+}
+
+.luxury-card {
+  background: var(--bg-pure);
+  border: 1px solid #f1f5f9;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.luxury-card:hover {
+  border-color: var(--primary-light);
+  box-shadow: 0 30px 60px -12px rgba(6, 78, 59, 0.12);
+  transform: translateY(-8px);
+}
+
+/* Premium Buttons */
+.btn-luxury {
+  @apply relative overflow-hidden bg-slate-900 text-white font-bold py-4 px-10 rounded-2xl transition-all duration-500 flex items-center gap-3 hover:bg-primary-deep hover:shadow-2xl active:scale-[0.97];
+}
+
+.btn-luxury-outline {
+  @apply border-2 border-slate-900 text-slate-900 font-bold py-4 px-10 rounded-2xl transition-all duration-500 hover:bg-slate-900 hover:text-white active:scale-[0.97];
+}
+
+.btn-primary {
+  @apply relative overflow-hidden bg-primary text-white font-bold py-4 px-10 rounded-2xl transition-all duration-500 flex items-center gap-3 hover:bg-primary-deep hover:shadow-2xl active:scale-[0.97];
+}
+
+.btn-outline {
+  @apply border-2 border-primary text-primary font-bold py-4 px-10 rounded-2xl transition-all duration-500 hover:bg-primary hover:text-white active:scale-[0.97];
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary-deep), var(--primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f8fafc; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
