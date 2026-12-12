@@ -1,5 +1,7 @@
 # Al Sheikh Mobiles
 
+![Project banner](./assets/banner.svg)
+
 A web project for a mobile shop (React + Vite).
 
 ## Overview
